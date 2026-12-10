@@ -1,10 +1,1 @@
-{
-  "latest": "1.4",
-  "min": "1.0",
-  "msg_ar": "نزّلنا لعبتين جديدتين: القنبلة والأوامر، ولعبة اليوم، وتصحيحات كثيرة. حدّث الحين!",
-  "msg_en": "Two new games: The Bomb and Dares, plus Game of the day and many fixes. Update now!",
-  "links": {
-    "ios": "itms-apps://apps.apple.com/app/id6839928985",
-    "android": "market://details?id=ae.tamashah.app"
-  }
-}
+{"latest":"1.6","min":"1.0","msg_ar":"نسخة جديدة من طماشة: لعبتان جديدتان (الملك والحرامي، وأنتاكشري) واللغة الهندية. حدّث الآن!","msg_en":"New Tamashah update: two new games (Raja Mantri Chor Sipahi and Antakshari) plus Hindi. Update now!","msg_ur":"طماشہ کا نیا ورژن: دو نئے کھیل (راجا منتری چور سپاہی اور انتاکشری) اور ہندی زبان۔ ابھی اپڈیٹ کریں!","msg_hi":"तमाशा का नया वर्ज़न: दो नए खेल (राजा मंत्री चोर सिपाही और अंताक्षरी) और हिन्दी भाषा। अभी अपडेट करें!","links":{"ios":"itms-apps://apps.apple.com/app/id6839928985","android":"market://details?id=ae.tamashah.app"}}
