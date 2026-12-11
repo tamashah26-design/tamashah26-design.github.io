@@ -1,1 +1,18 @@
-{"latest":"1.6","min":"1.0","msg_ar":"نسخة جديدة من طماشة: لعبتان جديدتان (الملك والحرامي، وأنتاكشري) واللغة الهندية. حدّث الآن!","msg_en":"New Tamashah update: two new games (Raja Mantri Chor Sipahi and Antakshari) plus Hindi. Update now!","msg_ur":"طماشہ کا نیا ورژن: دو نئے کھیل (راجا منتری چور سپاہی اور انتاکشری) اور ہندی زبان۔ ابھی اپڈیٹ کریں!","msg_hi":"तमाशा का नया वर्ज़न: दो नए खेल (राजा मंत्री चोर सिपाही और अंताक्षरी) और हिन्दी भाषा। अभी अपडेट करें!","links":{"ios":"itms-apps://apps.apple.com/app/id6839928985","android":"market://details?id=ae.tamashah.app"}}
+{
+ "latest": "1.7",
+ "min": "1.0",
+ "msg_ar": "نسخة جديدة من طماشة: لعبة «البحث عن الكلمات» بمستويات ومواضيع، و«سباق الكلمات» للجماعات. حدّث الآن!",
+ "msg_en": "New Tamashah update: Word Search with themed levels, plus Word Race for groups. Update now!",
+ "msg_ur": "طماشہ کا نیا ورژن: موضوعاتی لیولز کے ساتھ «لفظوں کی تلاش»، اور دوستوں کے لیے «لفظوں کی دوڑ»۔ ابھی اپڈیٹ کریں!",
+ "msg_hi": "तमाशा का नया वर्ज़न: विषयों वाले लेवल के साथ «शब्द खोज», और दोस्तों के लिए «शब्दों की दौड़»। अभी अपडेट करें!",
+ "links": {
+  "ios": "itms-apps://apps.apple.com/app/id6839928985",
+  "android": "market://details?id=ae.tamashah.app"
+ },
+ "ios": {
+  "latest": "1.6"
+ },
+ "android": {
+  "latest": "1.6"
+ }
+}
